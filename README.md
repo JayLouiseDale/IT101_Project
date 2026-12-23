@@ -3,9 +3,6 @@ Angel's Burger: Self-Service Kiosk and Single-Employee Order Management System
 
 Development of a Self-Service Kiosk and Single-Employee Order Management System for Angel's Burger
 
-IS108 Human Computer Interaction | IT101 MSME Final Project | AY 2026–2027
-Caraga State University
-
 Project Description
 
 This project is a web-based self-service ordering and point-of-sale (POS) system designed for an Angel's Burger kiosk operated by a single employee. It helps customers place orders independently while allowing employees to manage payments, food preparation, inventory and daily transactions. Owners can review sales and expenses to monitor business performance.
