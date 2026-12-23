@@ -1,0 +1,659 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Buy 1, Take 1 Burgers",
+      "sort_order": 1,
+      "active": 1
+    },
+    {
+      "id": 2,
+      "name": "Hotdog Sandwiches",
+      "sort_order": 2,
+      "active": 1
+    },
+    {
+      "id": 3,
+      "name": "Add-ons",
+      "sort_order": 4,
+      "active": 1
+    },
+    {
+      "id": 4,
+      "name": "Drinks",
+      "sort_order": 5,
+      "active": 1
+    },
+    {
+      "id": 5,
+      "name": "Ham, Bacon & Egg Sandwiches",
+      "active": 1,
+      "sort_order": 3
+    }
+  ],
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "Burger Bun",
+      "unit": "pcs",
+      "stock_qty": 200,
+      "reorder_level": 40,
+      "cost_per_unit": 2.5,
+      "active": 1
+    },
+    {
+      "id": 2,
+      "name": "Burger Patty",
+      "unit": "pcs",
+      "stock_qty": 200,
+      "reorder_level": 40,
+      "cost_per_unit": 5.5,
+      "active": 1
+    },
+    {
+      "id": 3,
+      "name": "Footlong Bun",
+      "unit": "pcs",
+      "stock_qty": 60,
+      "reorder_level": 15,
+      "cost_per_unit": 4.0,
+      "active": 1
+    },
+    {
+      "id": 4,
+      "name": "Hotdog Bun",
+      "unit": "pcs",
+      "stock_qty": 80,
+      "reorder_level": 20,
+      "cost_per_unit": 2.5,
+      "active": 1
+    },
+    {
+      "id": 5,
+      "name": "Footlong Sausage",
+      "unit": "pcs",
+      "stock_qty": 60,
+      "reorder_level": 15,
+      "cost_per_unit": 7.0,
+      "active": 1
+    },
+    {
+      "id": 6,
+      "name": "Hotdog Sausage",
+      "unit": "pcs",
+      "stock_qty": 80,
+      "reorder_level": 20,
+      "cost_per_unit": 3.5,
+      "active": 1
+    },
+    {
+      "id": 7,
+      "name": "Egg",
+      "unit": "pcs",
+      "stock_qty": 60,
+      "reorder_level": 12,
+      "cost_per_unit": 8.0,
+      "active": 1
+    },
+    {
+      "id": 8,
+      "name": "Cheese Slice",
+      "unit": "pcs",
+      "stock_qty": 120,
+      "reorder_level": 25,
+      "cost_per_unit": 4.0,
+      "active": 1
+    },
+    {
+      "id": 9,
+      "name": "Softdrink Bottle",
+      "unit": "pcs",
+      "stock_qty": 48,
+      "reorder_level": 12,
+      "cost_per_unit": 13.0,
+      "active": 1
+    },
+    {
+      "id": 10,
+      "name": "Bottled Water",
+      "unit": "pcs",
+      "stock_qty": 48,
+      "reorder_level": 12,
+      "cost_per_unit": 8.0,
+      "active": 1
+    },
+    {
+      "id": 11,
+      "name": "Sauce Mix",
+      "unit": "ml",
+      "stock_qty": 3000,
+      "reorder_level": 500,
+      "cost_per_unit": 0.02,
+      "active": 1
+    },
+    {
+      "id": 12,
+      "name": "Wrapper",
+      "unit": "pcs",
+      "stock_qty": 400,
+      "reorder_level": 80,
+      "cost_per_unit": 0.6,
+      "active": 1
+    },
+    {
+      "id": 13,
+      "name": "Lettuce",
+      "unit": "g",
+      "stock_qty": 2000,
+      "reorder_level": 400,
+      "cost_per_unit": 0.05,
+      "active": 1
+    },
+    {
+      "id": 14,
+      "name": "Bacon Strip",
+      "unit": "pcs",
+      "stock_qty": 80,
+      "reorder_level": 20,
+      "cost_per_unit": 7.5,
+      "active": 1
+    },
+    {
+      "id": 15,
+      "name": "Sandwich Bun",
+      "unit": "pcs",
+      "stock_qty": 80,
+      "reorder_level": 20,
+      "cost_per_unit": 3,
+      "active": 1
+    },
+    {
+      "id": 16,
+      "name": "Hungarian Sausage",
+      "unit": "pcs",
+      "stock_qty": 60,
+      "reorder_level": 15,
+      "cost_per_unit": 9,
+      "active": 1
+    },
+    {
+      "id": 17,
+      "name": "Jalapeno Slice",
+      "unit": "g",
+      "stock_qty": 1000,
+      "reorder_level": 200,
+      "cost_per_unit": 0.04,
+      "active": 1
+    }
+  ],
+  "menu_items": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Beef Burger Sandwich",
+      "description": "Beef patty, lettuce, special sauce. Buy 1 Take 1!",
+      "price": 48,
+      "icon": "burger",
+      "promo": "b1t1",
+      "pieces_per_order": 2,
+      "sort_order": 1,
+      "active": 1,
+      "image": "uploads/seed-beef-burger.jpg"
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "Cheesy Burger Sandwich",
+      "description": "Hamburger with a slice of melty cheese. Buy 1 Take 1!",
+      "price": 58,
+      "icon": "cheeseburger",
+      "promo": "b1t1",
+      "pieces_per_order": 2,
+      "sort_order": 2,
+      "active": 1,
+      "image": "uploads/seed-cheesy-burger.jpg"
+    },
+    {
+      "id": 3,
+      "category_id": 2,
+      "name": "Cheesy Footlong Sandwich",
+      "description": "Long, juicy sausage in a soft footlong bun.",
+      "price": 55,
+      "icon": "footlong",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "sort_order": 1,
+      "active": 1,
+      "image": "uploads/seed-cheesy-footlong.jpg"
+    },
+    {
+      "id": 4,
+      "category_id": 2,
+      "name": "Cheesy Hotdog Sandwich",
+      "description": "Classic hotdog in a toasted bun.",
+      "price": 58,
+      "icon": "hotdog",
+      "promo": "b1t1",
+      "pieces_per_order": 2,
+      "sort_order": 2,
+      "active": 1,
+      "image": "uploads/seed-cheesy-hotdog.jpg"
+    },
+    {
+      "id": 5,
+      "category_id": 3,
+      "name": "Add Egg",
+      "description": "Fried egg to put on your burger.",
+      "price": 19,
+      "icon": "egg",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "sort_order": 1,
+      "active": 1,
+      "image": "uploads/seed-fried-egg.jpg"
+    },
+    {
+      "id": 6,
+      "category_id": 3,
+      "name": "Add Cheese",
+      "description": "Extra slice of cheese.",
+      "price": 5,
+      "icon": "cheese",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "sort_order": 2,
+      "active": 1,
+      "image": null
+    },
+    {
+      "id": 7,
+      "category_id": 4,
+      "name": "Coca-Cola",
+      "description": "Cold bottled softdrink.",
+      "price": 25,
+      "icon": "soda",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "sort_order": 1,
+      "active": 1,
+      "image": "uploads/seed-coca-cola.jpg"
+    },
+    {
+      "id": 8,
+      "category_id": 4,
+      "name": "Bottled Water",
+      "description": "Cold purified water.",
+      "price": 25,
+      "icon": "water",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "sort_order": 2,
+      "active": 1,
+      "image": "uploads/seed-bottled-water.jpg"
+    },
+    {
+      "id": 9,
+      "category_id": 5,
+      "name": "Egg Sandwich",
+      "price": 24,
+      "image": "uploads/seed-egg-sandwich.jpg",
+      "icon": "egg",
+      "description": "Egg Sandwich",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "active": 1,
+      "sort_order": 9
+    },
+    {
+      "id": 10,
+      "category_id": 5,
+      "name": "Bacon Sandwich",
+      "price": 29,
+      "image": "uploads/seed-bacon-sandwich.jpg",
+      "icon": "bacon",
+      "description": "Bacon Sandwich",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "active": 1,
+      "sort_order": 10
+    },
+    {
+      "id": 11,
+      "category_id": 2,
+      "name": "Cheesy Hungarian Sandwich",
+      "price": 45,
+      "image": "uploads/seed-cheesy-hungarian.jpg",
+      "icon": "hotdog",
+      "description": "Cheesy Hungarian Sandwich",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "active": 1,
+      "sort_order": 11
+    },
+    {
+      "id": 12,
+      "category_id": 2,
+      "name": "Cheesy Jalape\u00f1o Footlong",
+      "price": 65,
+      "image": null,
+      "icon": "footlong",
+      "description": "Cheesy Jalape\u00f1o Footlong",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "active": 1,
+      "sort_order": 12
+    },
+    {
+      "id": 13,
+      "category_id": 3,
+      "name": "Add Bacon",
+      "price": 25,
+      "image": null,
+      "icon": "bacon",
+      "description": "Add Bacon",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "active": 1,
+      "sort_order": 13
+    },
+    {
+      "id": 14,
+      "category_id": 4,
+      "name": "Royal Tru-Orange",
+      "price": 25,
+      "image": "uploads/seed-royal-tru-orange.jpg",
+      "icon": "soda",
+      "description": "Royal Tru-Orange",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "active": 1,
+      "sort_order": 14
+    },
+    {
+      "id": 15,
+      "category_id": 4,
+      "name": "Sprite",
+      "price": 25,
+      "image": "uploads/seed-sprite.jpg",
+      "icon": "soda",
+      "description": "Sprite",
+      "promo": "none",
+      "pieces_per_order": 1,
+      "active": 1,
+      "sort_order": 15
+    }
+  ],
+  "recipes": [
+    {
+      "menu_item_id": 1,
+      "ingredient_id": 1,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 1,
+      "ingredient_id": 2,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 1,
+      "ingredient_id": 11,
+      "qty_per_piece": 10
+    },
+    {
+      "menu_item_id": 1,
+      "ingredient_id": 12,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 1,
+      "ingredient_id": 13,
+      "qty_per_piece": 5
+    },
+    {
+      "menu_item_id": 2,
+      "ingredient_id": 1,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 2,
+      "ingredient_id": 2,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 2,
+      "ingredient_id": 8,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 2,
+      "ingredient_id": 11,
+      "qty_per_piece": 10
+    },
+    {
+      "menu_item_id": 2,
+      "ingredient_id": 12,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 2,
+      "ingredient_id": 13,
+      "qty_per_piece": 5
+    },
+    {
+      "menu_item_id": 3,
+      "ingredient_id": 3,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 3,
+      "ingredient_id": 5,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 3,
+      "ingredient_id": 11,
+      "qty_per_piece": 10
+    },
+    {
+      "menu_item_id": 3,
+      "ingredient_id": 12,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 4,
+      "ingredient_id": 4,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 4,
+      "ingredient_id": 6,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 4,
+      "ingredient_id": 11,
+      "qty_per_piece": 10
+    },
+    {
+      "menu_item_id": 4,
+      "ingredient_id": 12,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 5,
+      "ingredient_id": 7,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 6,
+      "ingredient_id": 8,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 7,
+      "ingredient_id": 9,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 8,
+      "ingredient_id": 10,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 9,
+      "ingredient_id": 15,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 9,
+      "ingredient_id": 7,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 9,
+      "ingredient_id": 11,
+      "qty_per_piece": 10
+    },
+    {
+      "menu_item_id": 9,
+      "ingredient_id": 12,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 10,
+      "ingredient_id": 15,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 10,
+      "ingredient_id": 14,
+      "qty_per_piece": 2
+    },
+    {
+      "menu_item_id": 10,
+      "ingredient_id": 11,
+      "qty_per_piece": 10
+    },
+    {
+      "menu_item_id": 10,
+      "ingredient_id": 12,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 11,
+      "ingredient_id": 4,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 11,
+      "ingredient_id": 16,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 11,
+      "ingredient_id": 8,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 11,
+      "ingredient_id": 11,
+      "qty_per_piece": 10
+    },
+    {
+      "menu_item_id": 11,
+      "ingredient_id": 12,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 12,
+      "ingredient_id": 3,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 12,
+      "ingredient_id": 5,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 12,
+      "ingredient_id": 8,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 12,
+      "ingredient_id": 17,
+      "qty_per_piece": 10
+    },
+    {
+      "menu_item_id": 12,
+      "ingredient_id": 11,
+      "qty_per_piece": 10
+    },
+    {
+      "menu_item_id": 12,
+      "ingredient_id": 12,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 13,
+      "ingredient_id": 14,
+      "qty_per_piece": 2
+    },
+    {
+      "menu_item_id": 14,
+      "ingredient_id": 9,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 15,
+      "ingredient_id": 9,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 3,
+      "ingredient_id": 8,
+      "qty_per_piece": 1
+    },
+    {
+      "menu_item_id": 4,
+      "ingredient_id": 8,
+      "qty_per_piece": 1
+    }
+  ],
+  "orders": [],
+  "expenses": [],
+  "shifts": [],
+  "movements": [],
+  "audit": [],
+  "backups": [],
+  "exports": [],
+  "users": [
+    {
+      "id": 1,
+      "username": "owner",
+      "display_name": "Demo Owner",
+      "role": "owner",
+      "active": 1,
+      "password": "Demo1234"
+    },
+    {
+      "id": 2,
+      "username": "staff",
+      "display_name": "Demo Staff",
+      "role": "employee",
+      "active": 1,
+      "password": "Demo1234"
+    }
+  ],
+  "settings": {
+    "store_name": "Angel's Burger",
+    "tagline": "Ang Burger ng Bayan!",
+    "branch": "",
+    "logo": "uploads/seed-logo.jpg",
+    "background": null,
+    "bg_overlay": 88,
+    "gcash_qr": null,
+    "unpaid_timeout_min": 10,
+    "max_open_orders": 0
+  }
+}
